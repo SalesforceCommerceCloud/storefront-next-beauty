@@ -228,7 +228,7 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Men's Classic Deer Gloves"
                                 >
                                   Men's Classic Deer Gloves
@@ -365,7 +365,7 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $42.00
+                                      £42.00
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -374,7 +374,7 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                                     >
                                       Men's Classic Deer Gloves
                                        
-                                      Current price: $42.00
+                                      Current price: £42.00
                                     </span>
                                   </div>
                                 </div>
@@ -409,8 +409,9 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_7_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -512,7 +513,7 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                   <dd
                     class="justify-self-end"
                   >
-                    $42.00
+                    £42.00
                   </dd>
                   <dt
                     class="flex items-center"
@@ -525,7 +526,7 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                     class="justify-self-end"
                   >
                     <span>
-                      $5.99
+                      £5.99
                     </span>
                   </dd>
                   <dt
@@ -536,7 +537,7 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                   <dd
                     class="justify-self-end font-bold"
                   >
-                    $51.35
+                    £51.35
                   </dd>
                 </dl>
                 <hr
@@ -666,7 +667,7 @@ exports[`CartContent stories snapshot > CartWithItems story renders and matches 
                   data-size="default"
                   data-slot="button"
                   data-variant="default"
-                  href="/global/en-GB/checkout"
+                  href="/RefArchGlobal/en-GB/checkout"
                 >
                   Continue to Checkout
                 </a>
@@ -1099,7 +1100,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Men's Classic Deer Gloves"
                                 >
                                   Men's Classic Deer Gloves
@@ -1225,7 +1226,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $35.00
+                                      £35.00
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -1234,7 +1235,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                     >
                                       Men's Classic Deer Gloves
                                        
-                                      Current price: $35.00
+                                      Current price: £35.00
                                     </span>
                                   </div>
                                 </div>
@@ -1269,8 +1270,9 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_4k_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -1486,7 +1488,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Men's Classic Deer Gloves"
                                 >
                                   Men's Classic Deer Gloves
@@ -1623,7 +1625,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $45.00
+                                      £45.00
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -1632,7 +1634,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                     >
                                       Men's Classic Deer Gloves
                                        
-                                      Current price: $45.00
+                                      Current price: £45.00
                                     </span>
                                   </div>
                                 </div>
@@ -1667,8 +1669,9 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_4v_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -1829,7 +1832,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Men's Classic Deer Gloves"
                                 >
                                   Men's Classic Deer Gloves
@@ -1966,7 +1969,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $60.00
+                                      £60.00
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -1975,14 +1978,14 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                     >
                                       Men's Classic Deer Gloves
                                        
-                                      Current price: $60.00
+                                      Current price: £60.00
                                     </span>
                                   </div>
                                 </div>
                                 <div
                                   class="text-right text-muted-foreground text-sm"
                                 >
-                                  $30.00
+                                  £30.00
                                    
                                   each
                                 </div>
@@ -2016,8 +2019,9 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_5a_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="2"
@@ -2119,7 +2123,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                   <dd
                     class="justify-self-end"
                   >
-                    $140.00
+                    £140.00
                   </dd>
                   <dt
                     class="flex items-center"
@@ -2145,7 +2149,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                   <dd
                     class="justify-self-end font-bold"
                   >
-                    $151.20
+                    £151.20
                   </dd>
                 </dl>
                 <hr
@@ -2275,7 +2279,7 @@ exports[`CartContent stories snapshot > CartWithPickupDelivery story renders and
                   data-size="default"
                   data-slot="button"
                   data-variant="default"
-                  href="/global/en-GB/checkout"
+                  href="/RefArchGlobal/en-GB/checkout"
                 >
                   Continue to Checkout
                 </a>
@@ -2702,7 +2706,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Men's Classic Deer Gloves"
                                 >
                                   Men's Classic Deer Gloves
@@ -2839,7 +2843,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $40.00
+                                      £40.00
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -2848,7 +2852,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                                     >
                                       Men's Classic Deer Gloves
                                        
-                                      Current price: $40.00
+                                      Current price: £40.00
                                     </span>
                                   </div>
                                 </div>
@@ -2883,8 +2887,9 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_l_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -3045,7 +3050,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Men's Classic Deer Gloves"
                                 >
                                   Men's Classic Deer Gloves
@@ -3182,7 +3187,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $27.00
+                                      £27.00
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -3191,7 +3196,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                                     >
                                       Men's Classic Deer Gloves
                                        
-                                      Current price: $27.00
+                                      Current price: £27.00
                                     </span>
                                   </div>
                                 </div>
@@ -3226,8 +3231,9 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_10_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -3329,7 +3335,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                   <dd
                     class="justify-self-end"
                   >
-                    $75.00
+                    £75.00
                   </dd>
                   <dt
                     class="inline-block max-w-full truncate border-0 bg-muted px-2 py-0.5 text-xs font-semibold leading-4 text-secondary-foreground rounded-ui"
@@ -3341,7 +3347,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                   <dd
                     class="text-sm font-normal leading-5 text-muted-foreground text-right"
                   >
-                    -$5.00
+                    -£5.00
                   </dd>
                   <dt
                     class="inline-block max-w-full truncate border-0 bg-muted px-2 py-0.5 text-xs font-semibold leading-4 text-secondary-foreground rounded-ui"
@@ -3353,7 +3359,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                   <dd
                     class="text-sm font-normal leading-5 text-muted-foreground text-right"
                   >
-                    -$3.00
+                    -£3.00
                   </dd>
                   <dt
                     class="flex items-center"
@@ -3379,7 +3385,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                   <dd
                     class="justify-self-end font-bold"
                   >
-                    $72.36
+                    £72.36
                   </dd>
                 </dl>
                 <hr
@@ -3509,7 +3515,7 @@ exports[`CartContent stories snapshot > CartWithPromotions story renders and mat
                   data-size="default"
                   data-slot="button"
                   data-variant="default"
-                  href="/global/en-GB/checkout"
+                  href="/RefArchGlobal/en-GB/checkout"
                 >
                   Continue to Checkout
                 </a>
@@ -3815,7 +3821,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                 <dd
                   class="justify-self-end"
                 >
-                  $148.00
+                  £148.00
                 </dd>
                 <dt
                   class="flex items-center"
@@ -3841,7 +3847,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                 <dd
                   class="justify-self-end font-bold"
                 >
-                  $159.84
+                  £159.84
                 </dd>
               </dl>
               <hr
@@ -3971,7 +3977,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                 data-size="default"
                 data-slot="button"
                 data-variant="default"
-                href="/global/en-GB/checkout"
+                href="/RefArchGlobal/en-GB/checkout"
               >
                 Continue to Checkout
               </a>
@@ -4321,7 +4327,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                             >
                               <a
                                 class="hover:text-primary block break-words"
-                                href="/global/en-GB/p/TG508M"
+                                href="/RefArchGlobal/en-GB/p/TG508M"
                                 title="Men's Classic Deer Gloves"
                               >
                                 Men's Classic Deer Gloves
@@ -4447,7 +4453,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                     aria-hidden="true"
                                     class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                   >
-                                    $30.00
+                                    £30.00
                                   </span>
                                   <span
                                     aria-atomic="true"
@@ -4456,7 +4462,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                   >
                                     Men's Classic Deer Gloves
                                      
-                                    Current price: $30.00
+                                    Current price: £30.00
                                   </span>
                                 </div>
                               </div>
@@ -4491,8 +4497,9 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                 <input
                                   class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                   id="cart-qty-_r_1h_"
+                                  inputmode="numeric"
                                   max="98"
-                                  min="0"
+                                  min="1"
                                   step="1"
                                   type="number"
                                   value="1"
@@ -4708,7 +4715,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                             >
                               <a
                                 class="hover:text-primary block break-words"
-                                href="/global/en-GB/p/TG508M"
+                                href="/RefArchGlobal/en-GB/p/TG508M"
                                 title="Men's Classic Deer Gloves"
                               >
                                 Men's Classic Deer Gloves
@@ -4845,7 +4852,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                     aria-hidden="true"
                                     class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                   >
-                                    $42.00
+                                    £42.00
                                   </span>
                                   <span
                                     aria-atomic="true"
@@ -4854,7 +4861,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                   >
                                     Men's Classic Deer Gloves
                                      
-                                    Current price: $42.00
+                                    Current price: £42.00
                                   </span>
                                 </div>
                               </div>
@@ -4889,8 +4896,9 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                 <input
                                   class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                   id="cart-qty-_r_1s_"
+                                  inputmode="numeric"
                                   max="98"
-                                  min="0"
+                                  min="1"
                                   step="1"
                                   type="number"
                                   value="1"
@@ -5051,7 +5059,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                             >
                               <a
                                 class="hover:text-primary block break-words"
-                                href="/global/en-GB/p/TG508M"
+                                href="/RefArchGlobal/en-GB/p/TG508M"
                                 title="Men's Classic Deer Gloves"
                               >
                                 Men's Classic Deer Gloves
@@ -5188,7 +5196,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                     aria-hidden="true"
                                     class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                   >
-                                    $76.00
+                                    £76.00
                                   </span>
                                   <span
                                     aria-atomic="true"
@@ -5197,14 +5205,14 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                   >
                                     Men's Classic Deer Gloves
                                      
-                                    Current price: $76.00
+                                    Current price: £76.00
                                   </span>
                                 </div>
                               </div>
                               <div
                                 class="text-right text-muted-foreground text-sm"
                               >
-                                $38.00
+                                £38.00
                                  
                                 each
                               </div>
@@ -5238,8 +5246,9 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                 <input
                                   class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                   id="cart-qty-_r_27_"
+                                  inputmode="numeric"
                                   max="98"
-                                  min="0"
+                                  min="1"
                                   step="1"
                                   type="number"
                                   value="2"
@@ -5425,7 +5434,7 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                             >
                               <a
                                 class="hover:text-primary block break-words"
-                                href="/global/en-GB/p/TG508M"
+                                href="/RefArchGlobal/en-GB/p/TG508M"
                                 title="Free Silk Tie (Bonus)"
                               >
                                 Free Silk Tie (Bonus)
@@ -5537,8 +5546,9 @@ exports[`CartContent stories snapshot > MobileLayout story renders and matches s
                                   class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                   disabled=""
                                   id="cart-qty-_r_2f_"
+                                  inputmode="numeric"
                                   max="98"
-                                  min="0"
+                                  min="1"
                                   step="1"
                                   type="number"
                                   value="1"
@@ -5797,7 +5807,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Classic Fit Shirt"
                                 >
                                   Classic Fit Shirt
@@ -5934,7 +5944,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $20.00
+                                      £20.00
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -5943,7 +5953,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                                     >
                                       Classic Fit Shirt
                                        
-                                      Current price: $20.00
+                                      Current price: £20.00
                                     </span>
                                   </div>
                                 </div>
@@ -5978,8 +5988,9 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_2q_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -6140,7 +6151,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Red Tie"
                                 >
                                   Red Tie
@@ -6252,8 +6263,9 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     disabled=""
                                     id="cart-qty-_r_32_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -6377,7 +6389,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Blue Tie"
                                 >
                                   Blue Tie
@@ -6489,8 +6501,9 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     disabled=""
                                     id="cart-qty-_r_3a_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="1"
@@ -6555,7 +6568,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                   <dd
                     class="justify-self-end"
                   >
-                    $20.00
+                    £20.00
                   </dd>
                   <dt
                     class="inline-block max-w-full truncate border-0 bg-muted px-2 py-0.5 text-xs font-semibold leading-4 text-secondary-foreground rounded-ui"
@@ -6567,7 +6580,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                   <dd
                     class="text-sm font-normal leading-5 text-muted-foreground text-right"
                   >
-                    $0.00
+                    £0.00
                   </dd>
                   <dt
                     class="flex items-center"
@@ -6601,7 +6614,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                   <dd
                     class="justify-self-end font-bold"
                   >
-                    $20.00
+                    £20.00
                   </dd>
                 </dl>
                 <hr
@@ -6731,7 +6744,7 @@ exports[`CartContent stories snapshot > WithBonusProducts story renders and matc
                   data-size="default"
                   data-slot="button"
                   data-variant="default"
-                  href="/global/en-GB/checkout"
+                  href="/RefArchGlobal/en-GB/checkout"
                 >
                   Continue to Checkout
                 </a>
@@ -7207,7 +7220,7 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Solid Silk Tie"
                                 >
                                   Solid Silk Tie
@@ -7344,7 +7357,7 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $38.38
+                                      £38.38
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -7353,14 +7366,14 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                                     >
                                       Solid Silk Tie
                                        
-                                      Current price: $38.38
+                                      Current price: £38.38
                                     </span>
                                   </div>
                                 </div>
                                 <div
                                   class="text-right text-muted-foreground text-sm"
                                 >
-                                  $19.19
+                                  £19.19
                                    
                                   each
                                 </div>
@@ -7394,8 +7407,9 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_46_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="2"
@@ -7497,7 +7511,7 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                   <dd
                     class="justify-self-end"
                   >
-                    $38.38
+                    £38.38
                   </dd>
                   <dt
                     class="inline-block max-w-full truncate border-0 bg-muted px-2 py-0.5 text-xs font-semibold leading-4 text-secondary-foreground rounded-ui"
@@ -7509,7 +7523,7 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                   <dd
                     class="text-sm font-normal leading-5 text-muted-foreground text-right"
                   >
-                    -$3.84
+                    -£3.84
                   </dd>
                   <dt
                     class="flex items-center"
@@ -7535,7 +7549,7 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                   <dd
                     class="justify-self-end font-bold"
                   >
-                    $34.54
+                    £34.54
                   </dd>
                 </dl>
                 <hr
@@ -7735,7 +7749,7 @@ exports[`CartContent stories snapshot > WithErrorBanner story renders and matche
                   data-size="default"
                   data-slot="button"
                   data-variant="default"
-                  href="/global/en-GB/checkout"
+                  href="/RefArchGlobal/en-GB/checkout"
                 >
                   Continue to Checkout
                 </a>
@@ -8162,7 +8176,7 @@ exports[`CartContent stories snapshot > WithGiftLine story renders and matches s
                               >
                                 <a
                                   class="hover:text-primary block break-words"
-                                  href="/global/en-GB/p/TG508M"
+                                  href="/RefArchGlobal/en-GB/p/TG508M"
                                   title="Solid Silk Tie"
                                 >
                                   Solid Silk Tie
@@ -8299,7 +8313,7 @@ exports[`CartContent stories snapshot > WithGiftLine story renders and matches s
                                       aria-hidden="true"
                                       class="[&:not(:first-child)]:mt-6 text-xl font-bold leading-[120%] tracking-[-0.6px] text-card-foreground text-right relative"
                                     >
-                                      $38.38
+                                      £38.38
                                     </span>
                                     <span
                                       aria-atomic="true"
@@ -8308,14 +8322,14 @@ exports[`CartContent stories snapshot > WithGiftLine story renders and matches s
                                     >
                                       Solid Silk Tie
                                        
-                                      Current price: $38.38
+                                      Current price: £38.38
                                     </span>
                                   </div>
                                 </div>
                                 <div
                                   class="text-right text-muted-foreground text-sm"
                                 >
-                                  $19.19
+                                  £19.19
                                    
                                   each
                                 </div>
@@ -8349,8 +8363,9 @@ exports[`CartContent stories snapshot > WithGiftLine story renders and matches s
                                   <input
                                     class="w-9 min-w-[2ch] text-center text-sm font-semibold leading-normal text-foreground border-0 bg-transparent focus-visible:outline-2 focus-visible:outline-offset-[-2px] disabled:opacity-50 disabled:cursor-not-allowed [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                                     id="cart-qty-_r_3o_"
+                                    inputmode="numeric"
                                     max="98"
-                                    min="0"
+                                    min="1"
                                     step="1"
                                     type="number"
                                     value="2"
@@ -8477,7 +8492,7 @@ exports[`CartContent stories snapshot > WithGiftLine story renders and matches s
                   <dd
                     class="justify-self-end"
                   >
-                    $38.38
+                    £38.38
                   </dd>
                   <dt
                     class="flex items-center"
@@ -8503,7 +8518,7 @@ exports[`CartContent stories snapshot > WithGiftLine story renders and matches s
                   <dd
                     class="justify-self-end font-bold"
                   >
-                    $38.38
+                    £38.38
                   </dd>
                 </dl>
                 <hr
@@ -8633,7 +8648,7 @@ exports[`CartContent stories snapshot > WithGiftLine story renders and matches s
                   data-size="default"
                   data-slot="button"
                   data-variant="default"
-                  href="/global/en-GB/checkout"
+                  href="/RefArchGlobal/en-GB/checkout"
                 >
                   Continue to Checkout
                 </a>

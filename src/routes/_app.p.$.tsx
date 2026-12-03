@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import { Suspense, Fragment } from 'react';
+import { Suspense, Fragment, lazy } from 'react';
 import { Await, useRouteLoaderData } from 'react-router';
 import type { loader as rootLoader } from '@/root';
 import type { Route } from './+types/_app.p.$';
@@ -28,7 +28,6 @@ import { attemptRouteSeoFallback } from '@/lib/seo/route-fallback.server';
 import { getConfig } from '@salesforce/storefront-next-runtime/config';
 import { siteContext } from '@salesforce/storefront-next-runtime/site-context';
 import ProductView from '@/components/product-view';
-import ChildProducts from '@/components/product-view/child-products';
 import CategoryBreadcrumbs from '@/components/category-breadcrumbs';
 import { isProductSet, isProductBundle } from '@/lib/product/product-utils';
 import ProductRecommendations from '@/components/product-recommendations';
@@ -91,6 +90,8 @@ import { ProductContentDataProvider } from '@/extensions/product-content/context
 // @sfdc-extension-block-start SFDC_EXT_SHIPPING_DELIVERY
 import { ShippingDeliveryProvider } from '@/extensions/shipping-delivery/context/shipping-delivery-context';
 // @sfdc-extension-block-end SFDC_EXT_SHIPPING_DELIVERY
+
+const ChildProducts = lazy(() => import('@/components/product-view/child-products'));
 
 @PageType({
     name: 'Product Detail Page',
@@ -430,7 +431,9 @@ function ProductContent({
                             {isProductASet || isProductABundle ? (
                                 <>
                                     <ProductView product={product} />
-                                    <ChildProducts parentProduct={product} />
+                                    <Suspense fallback={null}>
+                                        <ChildProducts parentProduct={product} />
+                                    </Suspense>
                                 </>
                             ) : (
                                 <ProductView product={product} />
