@@ -849,6 +849,9 @@
         "pageTitle": "Checkout"
     },
     "account": {
+        "groceryOrders": {
+            "option": "Option"
+        },
         "title": "Account Details",
         "subtitle": "Manage your personal information",
         "myAccount": "My Account",
