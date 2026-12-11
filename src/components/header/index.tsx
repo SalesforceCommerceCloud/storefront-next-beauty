@@ -33,6 +33,7 @@ import Logo from '../logo';
 import ChatPill from '@/components/header/chat-pill';
 import { useConfig } from '@salesforce/storefront-next-runtime/config';
 import type { AppConfig } from '@/types/config';
+import { useTranslation } from 'react-i18next';
 import { isCimulateEnabled, validateCimulateConfig, resolveShopperAgentConfig } from '@/components/cimulate';
 import { UITarget } from '@/targets/ui-target';
 import { cn } from '@/lib/utils';
@@ -75,6 +76,7 @@ export default function Header({
     announcementSlot,
     variant = 'full',
 }: HeaderProps): ReactElement {
+    const { t: tShopperAgent } = useTranslation('shopperAgent');
     const headerRef = useRef<HTMLElement>(null);
     const config = useConfig<AppConfig>();
     const shopperAgent = resolveShopperAgentConfig(config);
@@ -224,7 +226,7 @@ export default function Header({
                                 <LocationKeyedSearch />
                             </div>
                             <UITarget targetId="sfcc.header.before.cart" />
-                            {showChat && <ChatPill label={shopperAgent?.headerText} />}
+                            {showChat && <ChatPill label={shopperAgent?.headerText || tShopperAgent('headerText')} />}
                             <UserActions />
                             <CartBadge />
                         </div>
