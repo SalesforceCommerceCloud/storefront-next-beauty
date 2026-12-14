@@ -34,7 +34,7 @@
         /* Reserve the fixed header's responsive height before it is measured. */
         --header-height: 145px;
         --store-prompt-offset: var(--header-height);
-        scroll-padding-top: var(--header-height);
+        scroll-padding-top: calc(var(--header-height) + var(--agent-banner-height, 0px));
         scrollbar-gutter: stable;
     }
 

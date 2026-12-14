@@ -185,7 +185,7 @@ export default function Header({
                     // the canonical header's `[@media(max-height:400px)]:static` treatment. The reserved
                     // <main> top padding is zeroed at the same breakpoint in base.css so the now-in-flow
                     // header doesn't double-offset the content.
-                    'bg-header-background text-header-foreground fixed top-0 left-0 right-0 z-50 [@media(max-height:400px)]:static',
+                    'bg-header-background text-header-foreground fixed top-[var(--agent-banner-height,0px)] left-0 right-0 z-50 [@media(max-height:400px)]:static',
                     'border-b border-header-border',
                     'transition-[background-color,border-color,color] duration-300 ease-out'
                 )}>
