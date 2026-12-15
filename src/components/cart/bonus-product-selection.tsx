@@ -37,6 +37,7 @@ import { Check } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
+import { useBasketUpdater } from '@/providers/basket';
 import { useToast } from '@/components/toast';
 import { getBonusProductCountsForPromotion } from '@/lib/cart/bonus-product-utils';
 import { requiresVariantSelection, getPrimaryProductImageUrl, isRuleBasedPromotion } from '@/lib/product/product-utils';
@@ -327,6 +328,7 @@ function BonusProductTile({
     onAddSettle: (productId: string) => void;
 }): ReactElement {
     const fetcher = useFetcher();
+    const updateBasket = useBasketUpdater();
     const { addToast } = useToast();
     const { t } = useTranslation();
     const config = useConfig();
@@ -359,6 +361,9 @@ function BonusProductTile({
 
                 // Only explicit failures toast. A successful remove returns a bare basket (no `success` field), so the
                 // strict `=== false` check keeps it quiet; an over-max add fails with `{ success: false }` and toasts.
+                if (fetcher.data.basketRefreshed && fetcher.data.basket) {
+                    updateBasket(fetcher.data.basket);
+                }
                 if (fetcher.data.success === false) {
                     addToast(
                         t('product:bonusProducts.failedToAdd', {
@@ -369,7 +374,7 @@ function BonusProductTile({
                 }
             }
         }
-    }, [fetcher.state, fetcher.data, addToast, t, onAddSettle, item.productId]);
+    }, [fetcher.state, fetcher.data, addToast, t, onAddSettle, item.productId, updateBasket]);
 
     const handleToggle = () => {
         if (isSelected) {
