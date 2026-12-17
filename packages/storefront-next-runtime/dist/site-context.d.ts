@@ -33,6 +33,16 @@ type SiteConfig = {
   localeDetectionConfig?: DetectionConfig;
   currencyCookieName?: string;
   cookieOptions?: CookieOptions;
+  /** Enables the Page Designer `__siteId` handoff redirect. */
+  previewOptions?: PreviewOptions;
+  /**
+   * This request's Page Designer mode, from your mode detection. When omitted or null, mode is read
+   * from the request URL.
+   */
+  modeDetection?: {
+    isDesignMode: boolean;
+    isPreviewMode: boolean;
+  } | null;
 };
 /**
  * URL configuration for Page Designer storefront handoffs.
@@ -323,7 +333,7 @@ declare function serializeContextCookies(request: Request, response: Response, s
  *
  * Does not import or read from app config context; the consumer supplies config.
  */
-declare function createSiteContextMiddleware(config: SiteConfig, previewOptions?: PreviewOptions): MiddlewareFunction<Response>;
+declare function createSiteContextMiddleware(config: SiteConfig): MiddlewareFunction<Response>;
 //#endregion
 //#region src/site-context/cookies.d.ts
 /**
