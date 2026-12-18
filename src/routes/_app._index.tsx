@@ -16,6 +16,7 @@
 import { getSafeReturnUrl } from '@/lib/utils';
 import { Suspense } from 'react';
 import { Await, redirect, useAsyncError, type LoaderFunctionArgs } from 'react-router';
+import type { Route } from './+types/_app._index';
 import type { ShopperProducts, ShopperSearch } from '@/scapi';
 import { fetchCarouselProducts } from '@/components/product-carousel/loaders';
 import { fetchCategories } from '@/lib/api/categories.server';
@@ -38,8 +39,11 @@ import hero04 from '/images/hero-04.webp';
 import HeroCarousel, { type HeroSlide } from '@/components/hero-carousel';
 import { ProductCarouselSkeleton } from '@/components/product-carousel';
 import { ProductCarouselWithData } from '@/components/product-carousel/carousel';
-import { SeoMeta } from '@/components/seo-meta';
-import { buildCanonicalUrl } from '@/utils/canonical-url';
+import { buildSeoPageUrl } from '@/lib/seo/page-url.server';
+import { getTranslation } from '@salesforce/storefront-next-runtime/i18n';
+import { loadPageSeo } from '@/lib/seo/page-meta-tags.server';
+import { buildPageSeoMeta, type PageSeoData } from '@/lib/seo/page-meta-tags';
+
 import { useTranslation } from 'react-i18next';
 import type { NormalizedApiError } from '@/lib/api/normalized-api-error';
 import { createCategoryUrlFromLegacyPath } from '@/route-paths';
@@ -103,8 +107,7 @@ export type HomePageData = {
     page: Awaited<ReturnType<typeof fetchPageWithComponentData>>;
     searchResult: Promise<ShopperSearch.schemas['ProductSearchResult']>;
     categories: Promise<ShopperProducts.schemas['Category'][]>;
-    pageUrl: string;
-    ogImageUrl: string;
+    pageSeo?: PageSeoData;
 };
 
 /**
@@ -133,7 +136,7 @@ export async function loader(args: LoaderFunctionArgs): Promise<HomePageData> {
     }
 
     const currency = (args.context.get(siteContext) as SiteContext).currency;
-    const pageUrl = buildCanonicalUrl(requestUrl.origin, requestUrl.pathname, requestUrl.search);
+    const pageUrl = buildSeoPageUrl(args.context, requestUrl);
     const page = fetchPageWithComponentData(args, { pageId: 'homepage' });
     // @sfdc-extension-block-start SFDC_EXT_STORE_LOCATOR
     // The header and prompt must agree on the selected store in the first HTML frame.
@@ -151,19 +154,36 @@ export async function loader(args: LoaderFunctionArgs): Promise<HomePageData> {
     // first, observe their eventual outcome so a later API failure cannot become unhandled.
     void Promise.allSettled([searchResult, categories]);
 
-    const pageData = await page;
-    // @sfdc-extension-block-start SFDC_EXT_STORE_LOCATOR
-    await selectedStoreResolution;
-    // @sfdc-extension-block-end SFDC_EXT_STORE_LOCATOR
-
+    const ogImageUrl = new URL(hero01, requestUrl.origin).href;
+    const { t } = getTranslation(args.context);
+    const pageSeoPromise = loadPageSeo(args.context, {
+        defaults: {
+            rawTitle: true,
+            title: t('home:meta.title', { defaultValue: 'NextGen PWA Kit Store' }),
+            description: t('home:meta.description', {
+                defaultValue: 'Welcome to our web store for high performers!',
+            }),
+            openGraph: { type: 'website', url: pageUrl, image: ogImageUrl },
+        },
+        target: { scope: 'home' },
+        page,
+    });
+    const [pageData, pageSeo] = await Promise.all([
+        page,
+        pageSeoPromise,
+        // @sfdc-extension-line SFDC_EXT_STORE_LOCATOR
+        selectedStoreResolution,
+    ]);
     return {
+        pageSeo,
         page: pageData,
         searchResult,
         categories,
-        pageUrl,
-        ogImageUrl: new URL(hero01, requestUrl.origin).href,
     };
 }
+
+export const meta: Route.MetaFunction = ({ matches, loaderData, error }) =>
+    buildPageSeoMeta(matches, loaderData?.pageSeo, error);
 
 /**
  * Cosmetic vertical homepage — full-bleed hero carousel with sage green CTA.
@@ -277,18 +297,6 @@ export default function HomePage({ loaderData }: { loaderData: HomePageData }) {
                         background-color: oklch(0.36 0.065 155);
                     }
                 `}</style>
-                <SeoMeta
-                    rawTitle
-                    title={t('meta.title', { defaultValue: 'NextGen PWA Kit Store' })}
-                    description={t('meta.description', {
-                        defaultValue: 'Welcome to our web store for high performers!',
-                    })}
-                    openGraph={{
-                        type: 'website',
-                        url: loaderData.pageUrl,
-                        image: loaderData.ogImageUrl,
-                    }}
-                />
                 {/* Header Banner Region - critical content suspends at the page boundary */}
                 <div>
                     <Region
