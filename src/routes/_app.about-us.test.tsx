@@ -22,6 +22,7 @@ import { getTranslation } from '@salesforce/storefront-next-runtime/i18n';
 import AboutUs, { type AboutUsPageData, loader } from './_app.about-us';
 import { createTestContext } from '@/lib/test-utils';
 import { fetchPageWithComponentData } from '@/lib/page-designer/page-loader.server';
+import { requestOriginMiddleware } from '@/middlewares/request-origin';
 
 vi.mock('@/hooks/use-seo-url-context', () => ({
     useSeoUrlContext: () => ({ siteId: 'RefArchGlobal' }),
@@ -297,12 +298,13 @@ describe('AboutUs (cosmetic)', () => {
 
             const ctx = createTestContext();
             const args: Route.LoaderArgs = {
-                request: new Request('http://localhost/about-us'),
+                request: new Request('http://localhost/about-us', { headers: { host: 'localhost' } }),
                 url: new URL('http://localhost/about-us'),
                 params: { siteId: 'test-site', localeId: 'en-US' },
                 context: ctx,
                 pattern: '/about-us',
             };
+            await requestOriginMiddleware(args as never, () => Promise.resolve(new Response()));
             const result = await loader(args);
 
             expect(vi.mocked(fetchPageWithComponentData)).toHaveBeenCalledWith(args, { pageId: 'aboutus' });
