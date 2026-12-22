@@ -26,6 +26,8 @@ import { SiteProvider } from '@salesforce/storefront-next-runtime/site-context';
 import { mockLocale, mockSiteObject } from '@/test-utils/config';
 
 const mockSite = mockSiteObject;
+const mockUpdateBasket = vi.fn();
+vi.mock('@/providers/basket', () => ({ useBasketUpdater: () => mockUpdateBasket }));
 
 // ============================================================================
 // Mocks
@@ -477,6 +479,16 @@ describe('Cosmetic BonusProductSelection — 3-state toggle', () => {
         await waitFor(() => expect(capturedRemoveItemIds).toHaveLength(1));
         await waitFor(() => expect(buttonForProduct('Navy Tie')).toHaveTextContent(/selected/i));
         expect(mockAddToast).not.toHaveBeenCalled();
+    });
+
+    test('publishes native readback when assignment fails after gift creation', async () => {
+        const basket = { basketId: 'basket-1', lastModified: '2026-12-08T22:00:00Z' };
+        addResult = { success: false, basketRefreshed: true, basket, error: { message: 'Assignment failed' } };
+        renderSelection(buildFixture({ count: 2, maxBonusItems: 5 }));
+        await waitFor(() => expect(screen.getByText('Navy Tie')).toBeInTheDocument());
+        await userEvent.click(buttonForProduct('Navy Tie'));
+        await waitFor(() => expect(mockUpdateBasket).toHaveBeenCalledWith(basket));
+        expect(mockAddToast).toHaveBeenCalledWith(expect.any(String), 'error');
     });
 
     test('a failed add ({ success: false }) toasts and the tile falls back to Pick', async () => {
