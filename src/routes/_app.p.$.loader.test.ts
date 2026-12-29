@@ -14,6 +14,7 @@
  * limitations under the License.
  */
 import { beforeEach, describe, expect, test, vi } from 'vitest';
+import { mockAltSiteObject } from '@/test-utils/config';
 import type { RouterContextProvider } from 'react-router';
 import { ApiError, type ShopperProducts } from '@/scapi';
 import { appConfigContext } from '@salesforce/storefront-next-runtime/config';
@@ -74,7 +75,11 @@ describe('Cosmetic product route loader', () => {
     const context = {
         get: vi.fn((key) => {
             if (key === siteContext) {
-                return { currency: 'USD', site: { id: 'test-site' }, locale: { id: 'en-US' } };
+                return {
+                    currency: 'USD',
+                    site: { ...mockAltSiteObject, id: 'test-site' },
+                    locale: { id: 'en-US', preferredCurrency: 'USD' },
+                };
             }
             if (key === appConfigContext) {
                 return activeAppConfig;
